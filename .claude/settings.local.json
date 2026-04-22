@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs",
+      "Bash(ls /Users/mima0000/Desktop/个税/expo-app-demo/node_modules/@expo/vector-icons/build/*.js)",
+      "Bash(npx expo:*)",
+      "Bash(npx tsc:*)",
+      "Bash(kill %1)",
+      "Bash(find:*)"
+    ]
+  }
+}

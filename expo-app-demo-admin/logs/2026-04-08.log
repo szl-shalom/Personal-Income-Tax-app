@@ -1,0 +1,5 @@
+[4/8/2026, 9:28:59 AM] [koa3-cli] [INFO] Server is running on http://localhost:3000
+[4/8/2026, 9:28:59 AM] [koa3-cli] [INFO] Environment: development
+[4/8/2026, 9:32:52 AM] [koa3-cli] [INFO] Server is running on http://localhost:3000
+[4/8/2026, 9:32:52 AM] [koa3-cli] [INFO] Environment: development
+[4/8/2026, 9:35:02 AM] [koa3-cli] [INFO] User list fetched {"requestId":"mnpdln1r-vttg4j","method":"GET","url":"/api/user","count":2}

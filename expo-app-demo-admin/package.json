@@ -1,0 +1,46 @@
+{
+  "name": "expo-app-demo-admin",
+  "version": "1.0.0",
+  "description": "基于 Koa3 的 expo-app-demo-admin 项目",
+  "main": "app.js",
+  "preferGlobal": true,
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "koa3",
+    "scaffold",
+    "cli"
+  ],
+  "author": "hikerw <965366906@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/wangziwl/koa3-cli"
+  },
+  "homepage": "https://atwzc.cn/",
+  "license": "MIT",
+  "dependencies": {
+    "@koa/router": "^15.3.1",
+    "@ladjs/koa-views": "^9.0.0",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "ejs": "^4.0.1",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.3",
+    "koa": "^3.1.2",
+    "koa-bodyparser": "^4.4.1",
+    "koa-cors": "^0.0.16",
+    "koa-static": "^5.0.0",
+    "koa2-swagger-ui": "^5.12.0",
+    "mysql2": "^3.21.1",
+    "swagger-jsdoc": "^6.2.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "volta": {
+    "node": "20.18.1"
+  }
+}
